@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-06T20:21:31 IST" name="Default suite" finished-at="2026-07-06T20:24:27 IST" duration-ms="176100">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner.Testrunner@687e99d8]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-07-06T20:21:31 IST" name="Default test" finished-at="2026-07-06T20:24:27 IST" duration-ms="176100">
+      <class name="Runner.Testrunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:Runner.Testrunner@687e99d8]" started-at="2026-07-06T20:21:31 IST" name="setUpClass" finished-at="2026-07-06T20:21:32 IST" duration-ms="1253" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@795f8317]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner.Testrunner@687e99d8]" started-at="2026-07-06T20:21:32 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-06T20:21:49 IST" duration-ms="16451" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["verify homepage title"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Go World Trade Home Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner.Testrunner@687e99d8]" started-at="2026-07-06T20:21:49 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-06T20:21:56 IST" duration-ms="7702" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["verify about page title"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Go Worls Trade About Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner.Testrunner@687e99d8]" started-at="2026-07-06T20:21:56 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-06T20:22:35 IST" duration-ms="38464" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["verify product page and their categories"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Go World Trade Products Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner.Testrunner@687e99d8]" started-at="2026-07-06T20:22:35 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-06T20:22:50 IST" duration-ms="14956" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify Services Page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Services Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner.Testrunner@687e99d8]" started-at="2026-07-06T20:22:50 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-06T20:23:07 IST" duration-ms="16814" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify Contact Page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Contact Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner.Testrunner@687e99d8]" started-at="2026-07-06T20:23:07 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-06T20:24:27 IST" duration-ms="80277" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify Footer"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Footer Testing"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:Runner.Testrunner@687e99d8]" started-at="2026-07-06T20:24:27 IST" name="tearDownClass" finished-at="2026-07-06T20:24:27 IST" duration-ms="60" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- Runner.Testrunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
